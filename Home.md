@@ -1,1 +1,28 @@
-Welcome to the efficient-mvp-example wiki!
+Welcome to the `efficient-mvp-example` wiki!
+
+This project is an example of how you can create an impressive MVP in a short time. Visit [keepgrowing.in](https://keepgrowing.in/?s=efficient-mvp-example) to learn more about tools and techniques used to create this project.
+
+# Getting started
+
+First, [clone](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github/cloning-a-repository) this repository.
+
+Then, build it locally with:
+```bash
+mvn clean install
+```
+
+In order to run the application visit [Setting up a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Setting-up-a-local-environment) to learn how to start all required dependencies.
+
+# Built With
+
+* [Spring Boot v2.5+](https://spring.io/projects/spring-boot)
+* [Angular v12+](https://angular.io/)
+* [Maven](https://maven.apache.org/)
+* [Flyway](https://flywaydb.org/)
+* [PostgreSQL](https://www.postgresql.org/)
+* [Docker Compose](https://docs.docker.com/compose/)
+* [springdoc-openapi](https://springdoc.org/)
+* [Dummy4j](https://daniel-frak.github.io/dummy4j/)
+* [Testcontainers](https://www.testcontainers.org/)
+* [Bootstrap v5+](https://getbootstrap.com/)
+* [ng-bootstrap](https://ng-bootstrap.github.io/#/home)

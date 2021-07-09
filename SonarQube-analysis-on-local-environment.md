@@ -49,7 +49,7 @@ cd frontend
 mvn sonar:sonar -Pfrontend-pre-sonar -Dsonar.login=your_username -Dsonar.password=your_password
 ```
 
-Or use the shell script that you can find in the closing paragraphs of the [How to add an Angular module built with Maven to a SonarQube analysis](https://keepgrowing.in/angular/how-to-add-an-angular-module-built-with-maven-to-a-sonarqube-analysis/) post.
+Or use the shell script which you can find in the closing paragraphs of the [How to add an Angular module built with Maven to a SonarQube analysis](https://keepgrowing.in/angular/how-to-add-an-angular-module-built-with-maven-to-a-sonarqube-analysis/) post.
 
 ## Verifying results
 

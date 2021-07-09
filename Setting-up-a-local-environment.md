@@ -71,3 +71,34 @@ You can add `--volumes` option if you want to remove all named volumes.
 |           | sonar config | promtail    |
 |           |              | loki        |
 |           |              | grafana     |
+
+# Frontend
+
+## Prerequisites
+
+* Node.js - [Angular requires](https://angular.io/guide/setup-local#prerequisites) an [active or maintanance LTS](https://nodejs.org/en/about/releases/) version of Node.js. For the reference, you can check out this [unofficial compatibility matrix](https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3).
+
+You can use [Node Verion Manager](https://github.com/nvm-sh/nvm) to see which version is available on your environment:
+
+```bash
+nvm ls
+```
+
+## Running frontend
+
+If you want to see how changes you make in the frontend code affects the application you don't need to build it together with the `backend` module every time. Use the following commands:
+
+```shell
+cd frontend/src/main/angular
+ng serve
+```
+
+and visit [http://localhost:4200/](http://localhost:4200/). The application reloads automatically which speeds up your work.
+
+In order to incorporate changes with the project rebuild the whole application from the main project directory with:
+
+```shell
+mvn clean install
+```
+
+Only then the changes will be visible when the app is being served on the [http://localhost:8080/](http://localhost:8080/).

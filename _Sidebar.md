@@ -1,0 +1,2 @@
+# [Home](https://github.com/little-pinecone/efficient-mvp-example/wiki/Home)
+# [Setting up a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Setting-up-a-local-environment)

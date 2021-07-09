@@ -78,7 +78,7 @@ You can add `--volumes` option if you want to remove all named volumes.
 
 ## Summary
 
-What docker services are for each dependency mentioned above:
+What docker services are run for each dependency category mentioned above:
 
 | database  | sonarqube        | monitoring  |
 | --------- | ---------------- | ----------- |

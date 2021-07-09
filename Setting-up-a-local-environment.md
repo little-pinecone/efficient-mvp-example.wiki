@@ -101,4 +101,4 @@ In order to incorporate changes with the project rebuild the whole application f
 mvn clean install
 ```
 
-Only then the changes will be visible when the app is being served on the [http://localhost:8080/](http://localhost:8080/).
+Only then the changes will be visible when the app is being served on [http://localhost:8080/](http://localhost:8080/).

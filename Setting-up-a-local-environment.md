@@ -9,11 +9,24 @@ This section contains details of setting up a working development environment.
 * [Docker](https://www.docker.com/)
 * [Docker Compose](https://docs.docker.com/compose/)
 
+## Versions and credentials
+
+You'll find all default versions and credentials for dependencies in the [backend/docker/.env](https://github.com/little-pinecone/efficient-mvp-example/blob/master/backend/docker/.env) file.
+
 ## Required dependencies
 
 Below you'll find all dependencies that have to be run before starting the application.
 
 ### Database
+
+To start the default database:
+
+```shell
+cd docker
+docker-compose -f docker-compose-database.yml up -d 
+```
+
+The database will be available for the backend module under the `jdbc:postgresql://localhost:5432/efficientmvpexample` url.
 
 ## Optional dependencies
 
@@ -21,13 +34,29 @@ Below you'll find all dependencies that can be run to facilitate working on the 
 
 ### Monitoring
 
+If you want to test the monitoring services remember to run the application in docker as well:
+
+```shell
+cd docker
+docker-compose -f docker-compose-database.yml -f docker-compose-app.yml -f docker-compose-monitoring.yml up -d
+```
+
 ### SonarQube
+
+To start an automatically configured SonarQube instance:
+
+```shell
+cd docker
+docker-compose -f docker-compose-sonar.yml up -d 
+```
+
+This command starts two services: `sonarqube` and `sonarqube_config`. It's important to start them both together the first time. `sonarqube_config` uses the default SonarQube credentials to import custom profiles for code analysis. Since SonarQube requires password change on the first time a user logs in there is no point in running `sonarqube_config` again on the same environment. Running it again when profiles has been already imported is redundant even if you adjust the credentials.
 
 ## Summary
 
-| database  | sonarqube    | monitoring  | staging                        |
-| --------- | ------------ | ----------- | ------------------------------ |
-| postgres  | sonarqube    | prometheus  | app                            |
-|           | sonar config | promtail    | everything from **database**   |
-|           |              | loki        | everything from **monitoring** |
-|           |              | grafana     |                                |
+| database  | sonar        | monitoring  |
+| --------- | ------------ | ----------- |
+| postgres  | sonarqube    | prometheus  |
+|           | sonar config | promtail    |
+|           |              | loki        |
+|           |              | grafana     |

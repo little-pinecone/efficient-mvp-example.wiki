@@ -52,6 +52,17 @@ docker-compose -f docker-compose-sonar.yml up -d
 
 This command starts two services: `sonarqube` and `sonarqube_config`. It's important to start them both together the first time. `sonarqube_config` uses the default SonarQube credentials to import custom profiles for code analysis. Since SonarQube requires password change on the first time a user logs in there is no point in running `sonarqube_config` again on the same environment. Running it again when profiles has been already imported is redundant even if you adjust the credentials.
 
+## Shutting dependencies down
+
+To stop all dependencies:
+
+```shell
+cd docker
+docker-compose -f docker-compose-database.yml -f docker-compose-app.yml -f docker-compose-monitoring.yml down
+```
+
+You can add `--volumes` option if you want to remove all named volumes.
+
 ## Summary
 
 | database  | sonar        | monitoring  |

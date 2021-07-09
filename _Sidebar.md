@@ -2,6 +2,8 @@
 
 Eficient MVP example
 
+***
+
 * [Home](https://github.com/little-pinecone/efficient-mvp-example/wiki/Home)
 
 Documentation

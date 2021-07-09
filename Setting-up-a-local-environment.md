@@ -1,5 +1,3 @@
-# Setting up a local environment
-
 This section contains details of setting up a working dev environment.
 
 ## Backend

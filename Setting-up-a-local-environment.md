@@ -78,12 +78,14 @@ You can add `--volumes` option if you want to remove all named volumes.
 
 ## Summary
 
-| database  | sonar        | monitoring  |
-| --------- | ------------ | ----------- |
-| postgres  | sonarqube    | prometheus  |
-|           | sonar config | promtail    |
-|           |              | loki        |
-|           |              | grafana     |
+What docker services are for each dependency mentioned above:
+
+| database  | sonarqube        | monitoring  |
+| --------- | ---------------- | ----------- |
+| postgres  | sonarqube        | prometheus  |
+|           | sonarqube_config | promtail    |
+|           |                  | loki        |
+|           |                  | grafana     |
 
 # Frontend
 

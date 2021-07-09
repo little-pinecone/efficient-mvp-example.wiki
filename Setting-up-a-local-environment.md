@@ -80,7 +80,7 @@ You can add `--volumes` option if you want to remove all named volumes.
 
 What docker services are run for each dependency category mentioned above:
 
-| database  | sonarqube        | monitoring  |
+| Database  | SonarQube        | Monitoring  |
 | --------- | ---------------- | ----------- |
 | postgres  | sonarqube        | prometheus  |
 |           | sonarqube_config | promtail    |

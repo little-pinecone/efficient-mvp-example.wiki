@@ -1,5 +1,19 @@
 This section contains details of setting up a working development environment.
 
+- [Backend](#backend)
+  * [Prerequisites](#prerequisites)
+  * [Versions and credentials](#versions-and-credentials)
+  * [Required dependencies](#required-dependencies)
+    + [Database](#database)
+  * [Optional dependencies](#optional-dependencies)
+    + [Monitoring](#monitoring)
+    + [SonarQube](#sonarqube)
+  * [Shutting dependencies down](#shutting-dependencies-down)
+  * [Summary](#summary)
+- [Frontend](#frontend)
+  * [Prerequisites](#prerequisites-1)
+  * [Running frontend](#running-frontend)
+
 # Backend
 
 ## Prerequisites

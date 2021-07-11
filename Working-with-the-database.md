@@ -28,6 +28,7 @@ In order to populate the database with randomly generated values:
 To create the database from scratch run the following commands in the project directory:
 
 ```shell
+docker container stop efficientmvpexample_app_1 
 docker container rm -f efficientmvpexample_postgres_1 
 docker volume rm efficientmvpexample_postgres
 cd docker

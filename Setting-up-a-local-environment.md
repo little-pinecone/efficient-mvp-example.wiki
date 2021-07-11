@@ -10,6 +10,7 @@ This section contains details of setting up a working development environment.
     + [SonarQube](#sonarqube)
   * [Shutting dependencies down](#shutting-dependencies-down)
   * [Summary](#summary)
+  * [Required profiles](#required-profiles)
 - [Frontend](#frontend)
   * [Prerequisites](#prerequisites-1)
 

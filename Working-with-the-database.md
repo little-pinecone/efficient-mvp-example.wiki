@@ -31,7 +31,7 @@ To create the database from scratch run the following commands in the project di
 docker container stop efficientmvpexample_app_1 
 docker container rm -f efficientmvpexample_postgres_1 
 docker volume rm efficientmvpexample_postgres
-cd docker
+cd backend/docker
 docker-compose -f docker-compose-database.yml up -d
 ```
 

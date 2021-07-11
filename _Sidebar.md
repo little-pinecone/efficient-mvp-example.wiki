@@ -9,5 +9,11 @@ Eficient MVP example
 Documentation
 
 * [Setting up a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Setting-up-a-local-environment)
-* [Working with the application](https://github.com/little-pinecone/efficient-mvp-example/wiki/Working-with-the-application)
-* [SonarQube analysis on local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/SonarQube-analysis-on-local-environment)
+* Working with the application
+  * [Working with the database](https://github.com/little-pinecone/efficient-mvp-example/wiki/Working-with-the-database)
+  * [API documentation](https://github.com/little-pinecone/efficient-mvp-example/wiki/API-documentation)
+  * [Monitoring the application](https://github.com/little-pinecone/efficient-mvp-example/wiki/Monitoring-the-application)
+  * [Client code generation](https://github.com/little-pinecone/efficient-mvp-example/wiki/Client-code-generation)
+* Code quality
+  * [Running test suits](https://github.com/little-pinecone/efficient-mvp-example/wiki/Running-test-suits)
+  * [SonarQube analysis on local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/SonarQube-analysis-on-local-environment)

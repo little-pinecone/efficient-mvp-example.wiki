@@ -19,7 +19,7 @@ Default credentials:
 * user: `admin`
 * password: `admin`
 
-You'll have to **change the password on first log in**. Visit the SonarQube instance that is running on your local machine: [http://localhost:9000](http://localhost:9000) and set up new credentials (at least a new password). Use this new password when running every subsequent analysis.
+You'll have to **change the password on first log in**. Visit the SonarQube instance that is running on your local machine: [http://localhost:9000](http://localhost:9000) and set up a new password. Use this new password when running every subsequent analysis.
 
 ## Full analysis
 

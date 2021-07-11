@@ -23,6 +23,7 @@ The project can be built with various different profiles to allow for flexible c
 * `dbschema` - [saves Hibernate DDL schema](https://keepgrowing.in/tools/save-hibernate-ddl-schema-to-a-file/)
   to the `schema.sql` file (added to `.gitignore`)
 * `init` - enables [data initialization](https://keepgrowing.in/tools/how-i-enhanced-my-project-by-generating-custom-fake-data-with-dummy4j/)
+* `monitoring` - when the applicaiton runs alongside the monitoring services (Grafana, Loki, etc.)
 
 ## Maven profiles
 

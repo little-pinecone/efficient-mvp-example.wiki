@@ -1,5 +1,3 @@
-# Developing frontend code
-
 If you want to see how changes you make in the frontend code affects the application you don't need to build it together with the `backend` module every time. Use the following commands:
 
 ```shell

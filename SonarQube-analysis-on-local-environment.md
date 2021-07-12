@@ -53,4 +53,6 @@ Or use the shell script which you can find in the closing paragraphs of the [How
 
 ## Verifying results
 
-Visit the [Projects](http://localhost:9000/projects) page and choose the right project.
+Visit the [Projects](http://localhost:9000/projects) page and choose the right project. Depending of which modules were analysed you can see one, two, or three projects:
+
+![screenshot of sonar projects](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/sonar-projects-screenshot.png)

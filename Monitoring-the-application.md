@@ -15,14 +15,20 @@ The default credentials are specified in the [.env file](https://github.com/litt
 
 * Actuator endpoints: [http://localhost:8080/actuator](http://localhost:8080/actuator)
 
+![actuator screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/actuator-screenshot.png)
+
 # Prometheus
 
 * Prometheus targets: [http://localhost:9090/targets](http://localhost:9090/targets)
+
+![prometheus screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/prometheus-screenshot.png)
 
 # Grafana
 
 * Grafana dashboards: [http://localhost:3000/dashboards](http://localhost:3000/dashboards), the JVM(Micrometer) dashboard should be available by default.
 * Grafana datasources: [http://localhost:3000/datasources](http://localhost:3000/datasources), the Prometheus datasource should be available by default.
+
+![grafana dashboard screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/grafana-screenshot.png)
 
 # Logs
 
@@ -33,3 +39,5 @@ Example queries:
 * search by process: `{job="app"}|="[http-nio-8080-exec-1]"`
 * count errors from the last 5 minutes: `count_over_time({job="app"} |= "ERROR" [5m])`
 * search by time`{job="app"} |~ "2021-05-28 13:07"`
+
+![loki screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/loki-screenshot.png)

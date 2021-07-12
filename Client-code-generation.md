@@ -13,7 +13,11 @@ mvn clean verify -Pangular -DskipTests
 The application will be started so that the API specification can be obtained from the open api endpoint. 
 Therefore, the maven configuration for the `angular` profile starts the application with the profile `dev` and requires a connection to the db.
 
-The generated code is available in the `frontend/src/main/angular/src/backend` directory. Don't edit files in this directory manually.
+The generated code is available in the `frontend/src/main/angular/src/backend` directory:
+
+![screenshot of the generated client code for backend](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/generated-backend-code.png)
+
+Don't edit files in this directory manually.
 
 # Troubleshooting
 

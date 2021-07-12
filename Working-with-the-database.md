@@ -18,7 +18,10 @@ In order to populate the database with randomly generated values:
 
 1. Run the application with profile `init`.
 2. Perform a `GET` request to the `http://localhost:8080/api/init` endpoint. Application initializes database with fake
-   random values and returns the `seed` used for random data generation.
+   random values and returns the `seed` used for random data generation:
+
+![screenshot of db init](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/init-db-screenshot.png)
+
 3. You can pass the `seed` as a request parameter, e.g. `http://localhost:8080/api/init?seed=1234` to get the same
    values.
 4. Every initialization clears the database and restarts indexes before generating new records.

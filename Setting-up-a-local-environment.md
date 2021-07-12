@@ -88,6 +88,10 @@ What docker services are run for each dependency category mentioned above:
 |           |                  | loki        |
 |           |                  | grafana     |
 
+Result of the `docker ps` command when all **dependencies** and the **app** are running as docker services:
+
+![screenshot of all docker services](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/docker-services.jpg)
+
 ## Required profiles
 
 Make sure to run the Spring Boot application with the `dev` and `init` profiles during development. Otherwise, some configuration may be incorrect (invalid database connection, not being able to populate the database with data, etc.). The monitoring services will work correctly if the application is ran in a docker container configured in the [docker-compose-app.yml](https://github.com/little-pinecone/efficient-mvp-example/blob/master/backend/docker/docker-compose-app.yml) file.

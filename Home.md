@@ -11,7 +11,11 @@ Then, build it locally with:
 mvn clean install
 ```
 
-In order to run the application visit [Setting up a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Setting-up-a-local-environment) to learn how to start all required dependencies.
+In order to run the application visit [Setting up a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Setting-up-a-local-environment) to learn how to start all required dependencies. Once the dependencies are working, you can run the app in a command line adding all spring profiles you need (at least `dev` for the default database connection):
+
+```bash
+mvn spring-boot:run -Dspring-boot.run.profiles=dev
+```
 
 # Profiles summary
 

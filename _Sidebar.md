@@ -16,5 +16,5 @@ Documentation
   * [Client code generation](https://github.com/little-pinecone/efficient-mvp-example/wiki/Client-code-generation)
   * [Working with frontend on a local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/Working-with-frontend-on-a-local-environment)
 * Code quality
-  * [Running test suits](https://github.com/little-pinecone/efficient-mvp-example/wiki/Running-test-suits)
+  * [Running test suites](https://github.com/little-pinecone/efficient-mvp-example/wiki/Running-test-suites)
   * [SonarQube analysis on local environment](https://github.com/little-pinecone/efficient-mvp-example/wiki/SonarQube-analysis-on-local-environment)

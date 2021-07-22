@@ -12,6 +12,8 @@ The OpenAPI description in json format is available at the following url: [http:
 
 ![openapi screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/openapi-docs-screenshot.png)
 
+The API specification is also available in the `yaml` format under the http://localhost:8080/v3/api-docs.yaml link. You'll automatically get a downloadable file:
+
 # Postman collection
 
 The Postman collection for this project: [postman_collection.json](postman/efficient-mvp-example.postman_collection.json)  

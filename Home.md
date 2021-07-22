@@ -46,6 +46,7 @@ The project can be built with various different profiles to allow for flexible c
 * [PostgreSQL](https://www.postgresql.org/)
 * [Docker Compose](https://docs.docker.com/compose/)
 * [springdoc-openapi](https://springdoc.org/)
+* [OpenAPI Generator maven Plugin](https://mvnrepository.com/artifact/org.openapitools/openapi-generator-maven-plugin)
 * [Dummy4j](https://daniel-frak.github.io/dummy4j/)
 * [Testcontainers](https://www.testcontainers.org/)
 * [Bootstrap v5+](https://getbootstrap.com/)

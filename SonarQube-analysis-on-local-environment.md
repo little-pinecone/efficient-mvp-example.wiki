@@ -29,8 +29,6 @@ You can run analysis for the **whole project** (both backend and frontend):
 mvn clean verify sonar:sonar -Pfrontend-pre-sonar -Pcode-coverage -Dsonar.login=your_username -Dsonar.password=your_password
 ```
 
-Or use the shell script: `./run-sonar.sh -a`
-
 ## Backend analysis
 
 You can run analysis for the **backend** module:

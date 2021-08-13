@@ -28,6 +28,7 @@ The project can be built with various different profiles to allow for flexible c
   to the `schema.sql` file (added to `.gitignore`)
 * `init` - enables [data initialization](https://keepgrowing.in/tools/how-i-enhanced-my-project-by-generating-custom-fake-data-with-dummy4j/)
 * `monitoring` - when the applicaiton runs alongside the monitoring services (Grafana, Loki, etc.)
+* `angular` - used for client code generation. Applied automatically when the `angular` Maven profile is enabled.
 
 ## Maven profiles
 

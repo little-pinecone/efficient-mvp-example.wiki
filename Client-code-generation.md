@@ -7,6 +7,7 @@ First, start the database (as for the `dev` profile).
 To run client code generation using the `openapi-generator-maven-plugin` execute the following command:
 
 ```shell
+cd backend
 mvn clean verify -Pangular -DskipTests
 ```
 

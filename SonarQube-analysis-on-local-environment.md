@@ -23,7 +23,7 @@ You'll have to **change the password on first log in**. Visit the SonarQube inst
 
 ## Full analysis
 
-You can run analysis for the **whole project** (both backend and frontend):
+You can run a separate analysis for the **whole project** (both backend and frontend):
 
 ```shell
 mvn clean verify sonar:sonar -Pfrontend-pre-sonar -Pcode-coverage -Dsonar.login=your_username -Dsonar.password=your_password
@@ -31,7 +31,7 @@ mvn clean verify sonar:sonar -Pfrontend-pre-sonar -Pcode-coverage -Dsonar.login=
 
 ## Backend analysis
 
-You can run analysis for the **backend** module:
+You can run a separate analysis for the **backend** module:
 
 ```shell
 cd backend

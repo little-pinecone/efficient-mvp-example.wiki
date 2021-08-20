@@ -100,7 +100,7 @@ Make sure to run the Spring Boot application with the `dev` and `init` profiles 
 
 ## Prerequisites
 
-* Node.js - [Angular requires](https://angular.io/guide/setup-local#prerequisites) an [active or maintanance LTS](https://nodejs.org/en/about/releases/) version of Node.js. For the reference, you can check out this [unofficial compatibility matrix](https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3).
+* Node.js version that you specify in the `frontend-maven-plugin` configuration - [Angular requires](https://angular.io/guide/setup-local#prerequisites) an [active or maintenance LTS](https://nodejs.org/en/about/releases/) version of Node.js. For the reference, you can check out this [unofficial compatibility matrix](https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3).
 
 You can use [Node Verion Manager](https://github.com/nvm-sh/nvm) to see which version is available on your environment:
 

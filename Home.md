@@ -43,6 +43,7 @@ The project can be built with various different profiles to allow for flexible c
 * [Spring Boot v2.5+](https://spring.io/projects/spring-boot)
 * [Angular v12+](https://angular.io/)
 * [Maven](https://maven.apache.org/)
+* [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
 * [Flyway](https://flywaydb.org/)
 * [PostgreSQL](https://www.postgresql.org/)
 * [Docker Compose](https://docs.docker.com/compose/)

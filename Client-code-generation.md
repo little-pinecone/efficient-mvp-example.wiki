@@ -8,7 +8,7 @@ To run client code generation using the `openapi-generator-maven-plugin` execute
 
 ```shell
 cd backend
-mvn clean verify -Pangular -DskipTests
+mvn clean verify -Pangular -Dspring.profiles.active=dev -DskipTests
 ```
 
 The application will be started so that the API specification can be obtained from the open api endpoint. 

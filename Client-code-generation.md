@@ -1,7 +1,3 @@
-# Prerequisites
-
-First, start the database (as for the `dev` profile).
-
 # Compatibility
 
 Right now `openapi-generator` supports Angular 11.0.0. Although the generated code works with Angular 12+ used in this project, it's strongly recommended to update the generator plugin as soon as it starts supporting Angular 12.0.0 (see [Issue #9511](https://github.com/OpenAPITools/openapi-generator/issues/9511)).

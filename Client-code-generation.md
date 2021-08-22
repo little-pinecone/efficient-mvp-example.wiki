@@ -2,6 +2,34 @@
 
 Right now `openapi-generator` supports Angular 11.0.0. Although the generated code works with Angular 12+ used in this project, it's strongly recommended to update the generator plugin as soon as it starts supporting Angular 12.0.0 (see [Issue #9511](https://github.com/OpenAPITools/openapi-generator/issues/9511)).
 
+# Prerequisites
+
+Code generation relies on:
+
+* security configuration for the `dev` profile;
+* database configuration for the `angular` profile.
+
+Therefore, in the `angular` maven profile config we need to make sure that the app will be run with `dev` and `angular` profiles (in this exact order): 
+
+```
+<!-- backend/pom.xml -->
+…
+<profile>
+    <id>angular</id>
+        <build>
+            <plugins>
+                …
+                <plugin>
+                    <groupId>org.springframework.boot</groupId>
+                        …
+                        <configuration>
+                            <profiles>
+                                <profile>dev</profile>
+                                <profile>angular</profile>
+                            </profiles>
+…
+``` 
+
 # Generation code
 
 To run client code generation using the `openapi-generator-maven-plugin` execute the following command:

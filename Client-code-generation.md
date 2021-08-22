@@ -30,7 +30,7 @@ Therefore, in the `angular` maven profile config we need to make sure that the a
 …
 ``` 
 
-# Generation code
+# Generating code
 
 To run client code generation using the `openapi-generator-maven-plugin` execute the following command:
 

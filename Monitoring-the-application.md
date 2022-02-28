@@ -9,7 +9,7 @@ docker-compose -f docker-compose-database.yml -f docker-compose-app.yml -f docke
 
 That means that **you can't monitor the app that is not ran in a dockerized environment (e.g. from your IDE)**.
 
-The default credentials are specified in the [.env file](https://github.com/little-pinecone/efficient-mvp-example/blob/master/backend/docker/.env).
+The **default credentials** are specified in the [.env file](https://github.com/little-pinecone/efficient-mvp-example/blob/master/backend/docker/.env).
 
 # Actuator
 

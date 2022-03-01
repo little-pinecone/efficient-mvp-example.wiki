@@ -2,6 +2,10 @@ First, build and run the application. Then you'll be able to reach the API docs.
 
 # Swagger
 
+Credentials:
+* user: `spring`
+* password: `spring`
+
 The Swagger UI page: [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html):
 
 ![swagger screenshot](https://github.com/little-pinecone/efficient-mvp-example/blob/master/readme-images/swagger-screenshot.png)
